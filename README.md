@@ -1,2 +1,2 @@
 # spawncamping-octo-sansa
-Testing
+This is a very basic test
