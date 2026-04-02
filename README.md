@@ -1,2 +1,2 @@
 # spawncamping-octo-sansa
-This is a very basic test
+This is a test after an intentional conflict
